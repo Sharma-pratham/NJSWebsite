@@ -611,6 +611,20 @@ a:hover { color: var(--njs-red); }
   object-fit: cover;
 }
 
+.fav__new-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 1;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #E03030;
+  color: #FFF8F0;
+  font-size: 11px;
+  font-weight: 900;
+  line-height: 1;
+}
+
 .fav__meta {
   display: flex;
   align-items: flex-start;
@@ -657,6 +671,21 @@ a:hover { color: var(--njs-red); }
   font-size: clamp(22px, 3vw, 28px);
   color: var(--acc-text);
   margin: 0 0 18px;
+}
+
+.lineup__heading--new { flex-wrap: wrap; }
+
+.lineup__new-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #E03030;
+  color: #FFF8F0;
+  font-size: 11px;
+  font-weight: 900;
+  line-height: 1;
+  flex-shrink: 0;
 }
 
 .lineup__tick {
