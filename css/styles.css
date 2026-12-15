@@ -614,7 +614,7 @@ a:hover { color: var(--njs-red); }
 .fav__new-badge {
   position: absolute;
   top: 14px;
-  left: 14px;
+  right: 14px;
   z-index: 1;
   padding: 6px 10px;
   border-radius: 999px;
